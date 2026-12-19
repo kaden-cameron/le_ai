@@ -1,0 +1,213 @@
+{
+  "anonymizationNotice": "Todos os casos são ilustrativos e anonimizados: nomes de pessoas, empresas e detalhes privados foram trocados ou removidos.",
+  "caseStudies": [
+    {
+      "id": "case_music_agency_target",
+      "title": "Contrato de agenciamento com meta financeira alta",
+      "anonymizedPersona": "Músico independente da Zona Noroeste — caso ilustrativo",
+      "category": "contratos",
+      "docType": "music_or_service_contract",
+      "flags": ["minimum_revenue_penalty_trap", "unpaid_extra_chores_clause", "long_exclusivity_lockin"],
+      "situationPtBr": "Um músico recebeu de uma agência fictícia (\"Agência Estrela Produções\") um contrato de 24 meses. Uma cláusula dizia que, se ele não faturasse uma meta mínima em shows, teria que pagar a diferença do próprio bolso, com multa de até R$ 20.000. Outra cláusula pedia que ele ajudasse em tarefas de divulgação e montagem de eventos de outros artistas, sem dizer quanto receberia.",
+      "plainLessonPtBr": "Antes de assinar, vale fazer a conta: a meta é possível com a agenda real de shows? Se não bater, quanto sai do seu bolso por mês? Tarefas extras sem pagamento claro e prazos longos de exclusividade merecem conversa e, se possível, a revisão de um profissional. Multas muito altas podem ser discutidas.",
+      "legislationIds": ["cc_art_423", "cc_art_412", "cc_art_413", "cdc_art_51"],
+      "officialGuidanceIds": ["defensoria_sp_guide"],
+      "complaintsNotePtBr": null,
+      "nextSteps": [
+        {
+          "title": "Peça uma cópia e tempo para ler",
+          "description": "Você tem direito de levar o contrato para casa e ler com calma antes de assinar."
+        },
+        {
+          "title": "Procure orientação gratuita",
+          "description": "Leve o contrato à Defensoria Pública se estiver nos critérios de renda.",
+          "institutionName": "Defensoria Pública SP",
+          "phone": "0800 773 4340",
+          "url": "https://www.defensoria.sp.def.br"
+        }
+      ],
+      "tags": ["música", "agência", "multa", "meta", "exclusividade", "artista"]
+    },
+    {
+      "id": "case_store_card_interest",
+      "title": "Cartão de loja com juros altos e anuidade escondida",
+      "anonymizedPersona": "Moradora de Perus, trabalhadora do comércio — caso ilustrativo",
+      "category": "cartoes_credito",
+      "docType": "credit_card_or_loan",
+      "flags": ["high_credit_interest", "hidden_annual_or_admin_fee"],
+      "situationPtBr": "No caixa de uma loja, ofereceram um cartão \"sem anuidade\". Nas letras miúdas da proposta, havia uma tarifa mensal de manutenção e juros do rotativo bem acima da média do Banco Central. Depois de três meses pagando só o mínimo, a dívida tinha crescido muito.",
+      "plainLessonPtBr": "Pagar só o mínimo do cartão faz a dívida crescer rápido, porque entra no rotativo. A loja precisa informar antes os juros por mês e por ano e o custo total (CET). A dívida só pode ficar no rotativo até a fatura seguinte, e juros e encargos não podem passar do valor original da dívida. Compare com a média do Banco Central e, se a dívida já cresceu, procure o Procon para negociar.",
+      "legislationIds": ["cdc_art_52", "cdc_art_54b", "lei_14690_2023_rotativo", "cdc_art_46_47"],
+      "officialGuidanceIds": ["bcb_cartao_rotativo", "procon_sp_guide"],
+      "complaintsNotePtBr": "Emissores de cartão de loja aparecem com frequência no Consumidor.gov.br. Isso mostra histórico de atendimento, mas não prova, sozinho, que uma cobrança específica esteja errada.",
+      "nextSteps": [
+        {
+          "title": "Peça o CET por escrito",
+          "description": "Peça à loja o Custo Efetivo Total (CET) e a tabela de tarifas antes de aceitar."
+        },
+        {
+          "title": "Negocie com apoio do Procon",
+          "description": "Se a dívida já cresceu, o Procon-SP pode orientar e mediar.",
+          "institutionName": "Procon-SP",
+          "phone": "151",
+          "url": "https://www.procon.sp.gov.br"
+        }
+      ],
+      "tags": ["cartão", "loja", "juros", "rotativo", "anuidade", "tarifa"]
+    },
+    {
+      "id": "case_solar_shutoff",
+      "title": "Aviso de corte e acusação de irregularidade após instalar energia solar",
+      "anonymizedPersona": "Família de Perus que instalou placas solares — caso ilustrativo",
+      "category": "moradia_energia",
+      "docType": "utility_shutoff_notice",
+      "flags": ["utility_shutoff_warning", "power_diversion_accusation", "solar_grid_connection_dispute"],
+      "situationPtBr": "Depois de instalar placas solares, uma família recebeu da distribuidora um aviso de \"divergência de consumo\", um Termo de Ocorrência e Inspeção (TOI) e uma cobrança de \"recuperação de consumo\", com ameaça de corte se não pagasse.",
+      "plainLessonPtBr": "Energia solar em casa é permitida, mas a ligação na rede precisa ser pedida e aprovada pela distribuidora. Se houver acusação de irregularidade, você tem direito à cópia do TOI, de acompanhar a perícia e de apresentar defesa. O corte por falta de pagamento exige aviso prévio e não pode ser feito em sexta, fim de semana ou feriado.",
+      "legislationIds": ["lei_14300_2022", "lei_8987_art_6", "cdc_art_22"],
+      "officialGuidanceIds": ["aneel_ren_1000_solar", "aneel_ren_1000_toi", "aneel_ren_1000_corte", "aneel_ouvidoria_guide"],
+      "complaintsNotePtBr": "Distribuidoras de energia recebem muitas reclamações. Isso indica histórico de atendimento, mas não prova que a cobrança do seu caso esteja errada.",
+      "nextSteps": [
+        {
+          "title": "Peça a cópia do TOI e apresente defesa",
+          "description": "Guarde fotos do medidor, notas da instalação solar e protocolos de atendimento."
+        },
+        {
+          "title": "Reclame na Ouvidoria da ANEEL",
+          "description": "Se a distribuidora não resolver, registre na ANEEL.",
+          "institutionName": "Ouvidoria ANEEL",
+          "phone": "167",
+          "url": "https://www.gov.br/aneel"
+        }
+      ],
+      "tags": ["energia", "solar", "corte", "TOI", "medidor", "Enel", "luz"]
+    },
+    {
+      "id": "case_rent_double_guarantee",
+      "title": "Aluguel pedindo caução e fiador ao mesmo tempo",
+      "anonymizedPersona": "Jovem casal procurando casa em Perus — caso ilustrativo",
+      "category": "moradia_energia",
+      "docType": "rental_contract",
+      "flags": ["illegal_double_rental_guarantee"],
+      "situationPtBr": "Uma imobiliária fictícia pediu três meses de caução em dinheiro e, além disso, um fiador com imóvel próprio, no mesmo contrato de aluguel.",
+      "plainLessonPtBr": "A Lei do Inquilinato diz que o contrato de aluguel pode ter só uma modalidade de garantia. Se pedirem duas ao mesmo tempo (como caução e fiador), vale revisar com atenção e pedir orientação antes de assinar.",
+      "legislationIds": ["lei_inquilinato_art_37", "lei_inquilinato_art_38"],
+      "officialGuidanceIds": ["defensoria_sp_guide"],
+      "complaintsNotePtBr": null,
+      "nextSteps": [
+        {
+          "title": "Pergunte qual garantia será usada",
+          "description": "Peça para o contrato indicar só uma garantia (caução, fiador, seguro-fiança ou outra)."
+        },
+        {
+          "title": "Busque a Defensoria se houver pressão",
+          "description": "Questões de moradia são atendidas pela Defensoria Pública.",
+          "institutionName": "Defensoria Pública SP",
+          "phone": "0800 773 4340",
+          "url": "https://www.defensoria.sp.def.br"
+        }
+      ],
+      "tags": ["aluguel", "caução", "fiador", "garantia", "imobiliária", "moradia"]
+    },
+    {
+      "id": "case_blackout_double_billing",
+      "title": "Cobrança duplicada depois de apagão no bairro",
+      "anonymizedPersona": "Comerciante de Perus com pequeno mercado — caso ilustrativo",
+      "category": "moradia_energia",
+      "docType": "electricity_or_water_bill",
+      "flags": ["unclear_or_one_sided_terms"],
+      "situationPtBr": "Depois de dias de apagão no bairro, a conta de luz chegou com consumo \"estimado\" maior que o normal e uma segunda fatura do mesmo mês. Comida da geladeira estragou durante a falta de energia.",
+      "plainLessonPtBr": "Conta com leitura estimada ou fatura repetida merece contestação. Guarde as contas antigas para comparar, anote protocolos e registre a reclamação primeiro na distribuidora, depois no Procon ou na ANEEL. Se você pagou uma cobrança indevida, pode pedir a devolução em dobro. Prejuízos causados pela falta de energia também podem ser pedidos à distribuidora.",
+      "legislationIds": ["cdc_art_42", "cdc_art_22", "cdc_art_46_47"],
+      "officialGuidanceIds": ["procon_sp_guide", "consumidor_gov_guide", "aneel_ouvidoria_guide"],
+      "complaintsNotePtBr": "Apagões costumam gerar picos de reclamações. Isso mostra histórico de atendimento, mas não prova que a sua cobrança esteja errada.",
+      "nextSteps": [
+        {
+          "title": "Conteste a fatura com protocolo",
+          "description": "Ligue para a distribuidora, peça revisão e anote o número do protocolo."
+        },
+        {
+          "title": "Registre no Consumidor.gov.br",
+          "description": "Se não resolver, registre reclamação pública e gratuita.",
+          "institutionName": "Consumidor.gov.br",
+          "url": "https://www.consumidor.gov.br"
+        }
+      ],
+      "tags": ["apagão", "conta de luz", "cobrança duplicada", "estimada", "energia"]
+    }
+  ],
+  "communityIssues": [
+    {
+      "id": "issue_shutoff_friday",
+      "title": "Cortaram a luz numa sexta-feira. Pode?",
+      "category": "moradia_energia",
+      "descriptionPtBr": "Vizinhos relatam corte de energia por conta atrasada em sexta-feira à tarde.",
+      "comments": [
+        {
+          "id": "seed_c1",
+          "authorLabel": "Vizinha da Vila Perus",
+          "text": "Pela lei e pela regra da ANEEL, corte por falta de pagamento não pode começar em sexta, sábado, domingo, feriado ou véspera de feriado. Eu liguei na distribuidora, anotei o protocolo e religaram no mesmo dia.",
+          "createdAt": "2026-10-14T13:20:00.000Z",
+          "helpfulCount": 18,
+          "isSeed": true
+        },
+        {
+          "id": "seed_c2",
+          "authorLabel": "Morador do Jardim Russo",
+          "text": "Dica: tire foto do aviso de corte com a data. Ajuda muito na reclamação.",
+          "createdAt": "2026-10-15T09:05:00.000Z",
+          "helpfulCount": 9,
+          "isSeed": true
+        }
+      ]
+    },
+    {
+      "id": "issue_store_card_minimum",
+      "title": "Paguei só o mínimo do cartão da loja e a dívida dobrou",
+      "category": "cartoes_credito",
+      "descriptionPtBr": "Dúvidas sobre juros do rotativo em cartões de loja.",
+      "comments": [
+        {
+          "id": "seed_c3",
+          "authorLabel": "Moradora de Perus",
+          "text": "Fui no Procon (151) e consegui parcelar com juros menores. Levei todas as faturas.",
+          "createdAt": "2026-09-02T18:40:00.000Z",
+          "helpfulCount": 14,
+          "isSeed": true
+        }
+      ]
+    },
+    {
+      "id": "issue_rent_guarantee",
+      "title": "Imobiliária pediu caução E fiador",
+      "category": "moradia_energia",
+      "descriptionPtBr": "Relatos de pedidos de duas garantias no mesmo aluguel.",
+      "comments": [
+        {
+          "id": "seed_c4",
+          "authorLabel": "Inquilino do Recanto dos Humildes",
+          "text": "Mostrei para a imobiliária o artigo 37 da Lei do Inquilinato e eles aceitaram ficar só com a caução.",
+          "createdAt": "2026-08-21T12:10:00.000Z",
+          "helpfulCount": 11,
+          "isSeed": true
+        }
+      ]
+    },
+    {
+      "id": "issue_artist_contract",
+      "title": "Agência quer contrato de 2 anos com multa alta",
+      "category": "contratos",
+      "descriptionPtBr": "Artistas do bairro trocando experiências sobre contratos de agenciamento.",
+      "comments": [
+        {
+          "id": "seed_c5",
+          "authorLabel": "Músico da Zona Noroeste",
+          "text": "Não assinei na hora. Pedi para levar para casa e fui na Defensoria. Conseguiram me explicar a cláusula da multa e eu renegociei o prazo.",
+          "createdAt": "2026-11-03T20:15:00.000Z",
+          "helpfulCount": 21,
+          "isSeed": true
+        }
+      ]
+    }
+  ]
+}

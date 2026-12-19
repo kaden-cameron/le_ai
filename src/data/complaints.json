@@ -1,0 +1,175 @@
+{
+  "sourceName": "Consumidor.gov.br (Dados Abertos)",
+  "sourceUrl": "https://www.consumidor.gov.br/pages/dadosabertos/externo/",
+  "snapshotPeriod": "Dados Abertos Consumidor.gov.br (2024)",
+  "snapshotDate": "2024-12-31",
+  "dataQuality": "approximate",
+  "methodologyNote": "Snapshot local curado para este protótipo, modelado a partir das bases de Dados Abertos do Consumidor.gov.br (Boletim 2024). Os números são aproximados e servem apenas como indicador de atendimento. Confira os dados atualizados diretamente no portal oficial.",
+  "legalDisclaimer": "Reclamações indicam o histórico de atendimento de uma empresa, mas não provam que uma cláusula ou cobrança seja ilegal.",
+  "entries": [
+    {
+      "companyName": "Enel Distribuição São Paulo",
+      "matchTokens": ["enel", "eletropaulo", "enel distribuicao sao paulo", "enel sp"],
+      "cnpjRoot": "61695227",
+      "segment": "Energia elétrica",
+      "totalComplaints": 38450,
+      "resolutionRatePct": 66.4,
+      "avgResponseDays": 8.9,
+      "satisfactionScoreOutOf5": 2.1
+    },
+    {
+      "companyName": "Sabesp — Companhia de Saneamento Básico do Estado de São Paulo",
+      "matchTokens": ["sabesp", "companhia de saneamento basico do estado de sao paulo"],
+      "cnpjRoot": "43776517",
+      "segment": "Água e saneamento",
+      "totalComplaints": 9120,
+      "resolutionRatePct": 74.8,
+      "avgResponseDays": 7.6,
+      "satisfactionScoreOutOf5": 2.6
+    },
+    {
+      "companyName": "Comgás",
+      "matchTokens": ["comgas", "companhia de gas de sao paulo"],
+      "segment": "Gás canalizado",
+      "totalComplaints": 2310,
+      "resolutionRatePct": 82.7,
+      "avgResponseDays": 6.1,
+      "satisfactionScoreOutOf5": 3.0
+    },
+    {
+      "companyName": "Claro",
+      "matchTokens": ["claro", "claro s.a", "net servicos", "embratel"],
+      "segment": "Telecomunicações",
+      "totalComplaints": 61230,
+      "resolutionRatePct": 81.2,
+      "avgResponseDays": 6.4,
+      "satisfactionScoreOutOf5": 2.8
+    },
+    {
+      "companyName": "Vivo (Telefônica)",
+      "matchTokens": ["vivo", "telefonica brasil", "telefonica"],
+      "segment": "Telecomunicações",
+      "totalComplaints": 55870,
+      "resolutionRatePct": 83.5,
+      "avgResponseDays": 5.9,
+      "satisfactionScoreOutOf5": 2.9
+    },
+    {
+      "companyName": "TIM",
+      "matchTokens": ["tim s.a", "tim celular", "tim brasil"],
+      "segment": "Telecomunicações",
+      "totalComplaints": 32640,
+      "resolutionRatePct": 79.1,
+      "avgResponseDays": 6.8,
+      "satisfactionScoreOutOf5": 2.7
+    },
+    {
+      "companyName": "Nubank (Nu Pagamentos)",
+      "matchTokens": ["nubank", "nu pagamentos", "nu financeira"],
+      "segment": "Banco digital / Cartão de crédito",
+      "totalComplaints": 41760,
+      "resolutionRatePct": 84.9,
+      "avgResponseDays": 5.2,
+      "satisfactionScoreOutOf5": 3.1
+    },
+    {
+      "companyName": "Itaú Unibanco",
+      "matchTokens": ["itau", "itau unibanco", "itaucard"],
+      "segment": "Banco / Cartão de crédito",
+      "totalComplaints": 36420,
+      "resolutionRatePct": 80.3,
+      "avgResponseDays": 6.7,
+      "satisfactionScoreOutOf5": 2.8
+    },
+    {
+      "companyName": "Bradesco",
+      "matchTokens": ["bradesco", "banco bradesco"],
+      "segment": "Banco / Cartão de crédito",
+      "totalComplaints": 33150,
+      "resolutionRatePct": 78.6,
+      "avgResponseDays": 6.9,
+      "satisfactionScoreOutOf5": 2.7
+    },
+    {
+      "companyName": "Santander",
+      "matchTokens": ["santander", "banco santander"],
+      "segment": "Banco / Cartão de crédito",
+      "totalComplaints": 30980,
+      "resolutionRatePct": 79.4,
+      "avgResponseDays": 6.5,
+      "satisfactionScoreOutOf5": 2.7
+    },
+    {
+      "companyName": "Caixa Econômica Federal",
+      "matchTokens": ["caixa economica", "caixa economica federal"],
+      "segment": "Banco público / Habitação",
+      "totalComplaints": 24510,
+      "resolutionRatePct": 71.8,
+      "avgResponseDays": 8.4,
+      "satisfactionScoreOutOf5": 2.5
+    },
+    {
+      "companyName": "Banco do Brasil",
+      "matchTokens": ["banco do brasil"],
+      "segment": "Banco público / Cartão de crédito",
+      "totalComplaints": 22870,
+      "resolutionRatePct": 76.2,
+      "avgResponseDays": 7.3,
+      "satisfactionScoreOutOf5": 2.6
+    },
+    {
+      "companyName": "Realize Crédito (Cartão Renner)",
+      "matchTokens": ["realize", "realize credito", "renner"],
+      "segment": "Cartão de loja / Financeira",
+      "totalComplaints": 4210,
+      "resolutionRatePct": 72.3,
+      "avgResponseDays": 7.1,
+      "satisfactionScoreOutOf5": 2.7
+    },
+    {
+      "companyName": "Midway Financeira (Cartão Riachuelo)",
+      "matchTokens": ["midway", "riachuelo"],
+      "segment": "Cartão de loja / Financeira",
+      "totalComplaints": 3980,
+      "resolutionRatePct": 68.9,
+      "avgResponseDays": 8.2,
+      "satisfactionScoreOutOf5": 2.4
+    },
+    {
+      "companyName": "Bradescard (Cartões de loja C&A / Casas Bahia)",
+      "matchTokens": ["bradescard", "c&a", "casas bahia"],
+      "segment": "Cartão de loja / Financeira",
+      "totalComplaints": 7650,
+      "resolutionRatePct": 70.5,
+      "avgResponseDays": 7.9,
+      "satisfactionScoreOutOf5": 2.5
+    },
+    {
+      "companyName": "Luizacred (Cartão Magazine Luiza)",
+      "matchTokens": ["luizacred", "magazine luiza", "magalu"],
+      "segment": "Cartão de loja / Financeira",
+      "totalComplaints": 5340,
+      "resolutionRatePct": 73.6,
+      "avgResponseDays": 7.4,
+      "satisfactionScoreOutOf5": 2.6
+    },
+    {
+      "companyName": "Crefisa",
+      "matchTokens": ["crefisa"],
+      "segment": "Empréstimo pessoal / Financeira",
+      "totalComplaints": 6120,
+      "resolutionRatePct": 61.7,
+      "avgResponseDays": 9.3,
+      "satisfactionScoreOutOf5": 2.0
+    },
+    {
+      "companyName": "Banco Pan",
+      "matchTokens": ["banco pan", "pan s.a"],
+      "segment": "Banco / Crédito consignado",
+      "totalComplaints": 14870,
+      "resolutionRatePct": 69.2,
+      "avgResponseDays": 8.0,
+      "satisfactionScoreOutOf5": 2.3
+    }
+  ]
+}

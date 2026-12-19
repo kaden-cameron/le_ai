@@ -1,0 +1,301 @@
+{
+  "lastReviewed": "2026-12-18",
+  "rules": [
+    {
+      "id": "cdc_art_51",
+      "category": "legislation",
+      "citation": "CDC (Lei 8.078/1990), Art. 51, IV",
+      "title": "Cláusulas que colocam o consumidor em desvantagem exagerada",
+      "summaryPtBr": "O Código de Defesa do Consumidor diz que cláusulas que criam obrigações abusivas, colocam o consumidor em desvantagem exagerada ou vão contra a boa-fé podem ser questionadas. Uma cláusula assim merece revisão com calma antes de assinar.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": [
+        "minimum_revenue_penalty_trap",
+        "unpaid_extra_chores_clause",
+        "long_exclusivity_lockin",
+        "hidden_annual_or_admin_fee",
+        "unclear_or_one_sided_terms"
+      ],
+      "appliesToDocTypes": ["credit_card_or_loan", "music_or_service_contract", "electricity_or_water_bill", "other"],
+      "applicabilityNotePtBr": "Vale quando existe relação de consumo. Em contratos entre artista e agência, se o CDC se aplica depende do caso — confirme com um profissional."
+    },
+    {
+      "id": "cdc_art_46_47",
+      "category": "legislation",
+      "citation": "CDC (Lei 8.078/1990), Arts. 46 e 47",
+      "title": "Contratos devem ser claros — e dúvidas favorecem o consumidor",
+      "summaryPtBr": "O contrato precisa ser escrito de forma clara, e o consumidor precisa ter a chance de conhecer o conteúdo antes de assinar. Quando uma cláusula é confusa, ela deve ser interpretada da forma mais favorável ao consumidor.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": [
+        "unpaid_extra_chores_clause",
+        "hidden_annual_or_admin_fee",
+        "unclear_or_one_sided_terms"
+      ],
+      "appliesToDocTypes": ["credit_card_or_loan", "music_or_service_contract", "electricity_or_water_bill", "utility_shutoff_notice", "other"],
+      "applicabilityNotePtBr": "Vale quando existe relação de consumo."
+    },
+    {
+      "id": "cdc_art_54",
+      "category": "legislation",
+      "citation": "CDC (Lei 8.078/1990), Art. 54, §§ 3º e 4º",
+      "title": "Contrato de adesão: letra legível e destaque para o que limita seus direitos",
+      "summaryPtBr": "Em contratos prontos (de adesão), o texto deve ser claro, com letra de tamanho não menor que 12. As cláusulas que limitam direitos do consumidor devem aparecer com destaque, para serem vistas e entendidas com facilidade.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["hidden_annual_or_admin_fee", "unclear_or_one_sided_terms"],
+      "appliesToDocTypes": ["credit_card_or_loan", "music_or_service_contract", "other"],
+      "applicabilityNotePtBr": "Vale quando existe relação de consumo."
+    },
+    {
+      "id": "cdc_art_49",
+      "category": "legislation",
+      "citation": "CDC (Lei 8.078/1990), Art. 49",
+      "title": "Direito de arrependimento em 7 dias",
+      "summaryPtBr": "Quando a contratação acontece fora da loja (por internet, telefone ou em domicílio), o consumidor pode desistir em até 7 dias a partir da assinatura ou do recebimento do produto ou serviço, com devolução dos valores pagos.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["hidden_annual_or_admin_fee", "high_credit_interest"],
+      "appliesToDocTypes": ["credit_card_or_loan"],
+      "applicabilityNotePtBr": "Só vale para contratações feitas fora do estabelecimento comercial."
+    },
+    {
+      "id": "cdc_art_52",
+      "category": "legislation",
+      "citation": "CDC (Lei 8.078/1990), Art. 52",
+      "title": "Direito de saber os juros e o custo total antes de contratar crédito",
+      "summaryPtBr": "Em compras a prazo, cartões e empréstimos, a empresa deve informar antes, de forma clara: a taxa efetiva anual de juros, os juros de atraso, os acréscimos, o número de parcelas e o total a pagar. A multa por atraso não pode passar de 2% da prestação, e quem paga antes tem direito a desconto proporcional nos juros.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["high_credit_interest", "hidden_annual_or_admin_fee"],
+      "appliesToDocTypes": ["credit_card_or_loan"]
+    },
+    {
+      "id": "cdc_art_54b",
+      "category": "legislation",
+      "citation": "CDC (Lei 8.078/1990), Art. 54-B (incluído pela Lei 14.181/2021 — Superendividamento)",
+      "title": "Oferta de crédito deve mostrar o CET e os juros por mês",
+      "summaryPtBr": "Antes de contratar crédito, o consumidor deve receber informações claras sobre o Custo Efetivo Total (CET), a taxa efetiva mensal de juros, os juros e encargos em caso de atraso, o valor das parcelas e o direito de quitar a dívida antes do prazo.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["high_credit_interest", "hidden_annual_or_admin_fee"],
+      "appliesToDocTypes": ["credit_card_or_loan"]
+    },
+    {
+      "id": "lei_14690_2023_rotativo",
+      "category": "legislation",
+      "citation": "Lei 14.690/2023 e Resolução CMN nº 5.112/2023 (limite de juros do cartão)",
+      "title": "Juros do rotativo do cartão não podem passar de 100% da dívida",
+      "summaryPtBr": "Desde janeiro de 2024, a soma de juros e encargos do rotativo e do parcelamento da fatura do cartão de crédito não pode passar do valor original da dívida. Exemplo: uma dívida de R$ 500 não pode passar de R$ 1.000 só com juros e encargos.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["high_credit_interest"],
+      "appliesToDocTypes": ["credit_card_or_loan"],
+      "applicabilityNotePtBr": "Vale para cartões de crédito emitidos por instituições autorizadas pelo Banco Central, o que inclui a maioria dos cartões de loja ligados a financeiras."
+    },
+    {
+      "id": "cdc_art_42",
+      "category": "legislation",
+      "citation": "CDC (Lei 8.078/1990), Art. 42 e parágrafo único",
+      "title": "Cobrança sem ameaça — e devolução em dobro do que foi cobrado indevidamente",
+      "summaryPtBr": "Na cobrança de dívidas, o consumidor não pode ser exposto a constrangimento nem a ameaça. Quem paga uma cobrança indevida tem direito a receber de volta o dobro do que pagou a mais, com correção, salvo engano justificável da empresa.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["power_diversion_accusation"],
+      "appliesToDocTypes": ["electricity_or_water_bill", "utility_shutoff_notice"]
+    },
+    {
+      "id": "cdc_art_22",
+      "category": "legislation",
+      "citation": "CDC (Lei 8.078/1990), Art. 22",
+      "title": "Serviços essenciais devem ser adequados e contínuos",
+      "summaryPtBr": "Empresas que prestam serviços públicos, como energia e água, devem oferecer serviço adequado, eficiente e seguro. Para serviços essenciais, o fornecimento deve ser contínuo, e a empresa responde pelos danos que causar.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["utility_shutoff_warning", "power_diversion_accusation", "unclear_or_one_sided_terms"],
+      "appliesToDocTypes": ["electricity_or_water_bill", "utility_shutoff_notice"]
+    },
+    {
+      "id": "lei_8987_art_6",
+      "category": "legislation",
+      "citation": "Lei 8.987/1995, Art. 6º, §§ 3º e 4º (redação da Lei 14.015/2020)",
+      "title": "Corte por falta de pagamento: só com aviso prévio e nunca no fim de semana",
+      "summaryPtBr": "O corte de um serviço público por falta de pagamento só pode acontecer depois de aviso prévio. Ele não pode começar em sexta-feira, sábado, domingo, feriado ou no dia anterior a um feriado.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["utility_shutoff_warning"],
+      "appliesToDocTypes": ["utility_shutoff_notice", "electricity_or_water_bill"]
+    },
+    {
+      "id": "lei_14300_2022",
+      "category": "legislation",
+      "citation": "Lei 14.300/2022 (Marco Legal da Micro e Minigeração Distribuída)",
+      "title": "Energia solar em casa é um direito regulamentado",
+      "summaryPtBr": "A lei garante que o consumidor pode gerar a própria energia, por exemplo com placas solares, e ligá-la à rede da distribuidora. Para isso, é preciso fazer a solicitação de acesso e seguir as regras de conexão da distribuidora.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["solar_grid_connection_dispute"],
+      "appliesToDocTypes": ["utility_shutoff_notice", "electricity_or_water_bill"]
+    },
+    {
+      "id": "cc_art_423",
+      "category": "legislation",
+      "citation": "Código Civil (Lei 10.406/2002), Art. 423",
+      "title": "Contrato de adesão: cláusula ambígua favorece quem assinou",
+      "summaryPtBr": "Em contratos prontos (de adesão), em que você só assina sem poder mudar as cláusulas, se alguma cláusula for ambígua ou contraditória, deve valer a interpretação mais favorável a quem aderiu ao contrato.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": [
+        "minimum_revenue_penalty_trap",
+        "unpaid_extra_chores_clause",
+        "long_exclusivity_lockin",
+        "unclear_or_one_sided_terms"
+      ],
+      "appliesToDocTypes": ["music_or_service_contract", "rental_contract", "other"]
+    },
+    {
+      "id": "cc_art_412",
+      "category": "legislation",
+      "citation": "Código Civil (Lei 10.406/2002), Art. 412",
+      "title": "A multa não pode ser maior que a obrigação principal",
+      "summaryPtBr": "O valor da multa prevista no contrato (cláusula penal) não pode ser maior que o valor da obrigação principal do contrato.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["minimum_revenue_penalty_trap"],
+      "appliesToDocTypes": ["music_or_service_contract", "other"]
+    },
+    {
+      "id": "cc_art_413",
+      "category": "legislation",
+      "citation": "Código Civil (Lei 10.406/2002), Art. 413",
+      "title": "Multa contratual pode ser reduzida quando é excessiva",
+      "summaryPtBr": "O valor da multa contratual (cláusula penal) deve ser reduzido de forma equilibrada pelo juiz se parte do contrato já foi cumprida ou se o valor for claramente excessivo.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["minimum_revenue_penalty_trap", "long_exclusivity_lockin"],
+      "appliesToDocTypes": ["music_or_service_contract", "rental_contract", "other"]
+    },
+    {
+      "id": "lei_inquilinato_art_37",
+      "category": "legislation",
+      "citation": "Lei do Inquilinato (Lei 8.245/1991), Art. 37, parágrafo único",
+      "title": "Só uma garantia por contrato de aluguel",
+      "summaryPtBr": "A lei lista as garantias possíveis no aluguel (caução, fiança, seguro-fiança e cessão de quotas de fundo de investimento) e proíbe exigir mais de uma delas no mesmo contrato. Por exemplo: caução e fiador ao mesmo tempo.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["illegal_double_rental_guarantee"],
+      "appliesToDocTypes": ["rental_contract"]
+    },
+    {
+      "id": "lei_inquilinato_art_38",
+      "category": "legislation",
+      "citation": "Lei do Inquilinato (Lei 8.245/1991), Art. 38, § 2º",
+      "title": "Caução em dinheiro tem limite de 3 aluguéis",
+      "summaryPtBr": "A caução em dinheiro não pode passar do valor de três meses de aluguel e deve ser depositada em caderneta de poupança. O rendimento pertence ao inquilino quando a caução for devolvida.",
+      "officialUrl": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["illegal_double_rental_guarantee"],
+      "appliesToDocTypes": ["rental_contract"]
+    },
+    {
+      "id": "aneel_ren_1000_corte",
+      "category": "official_guidance",
+      "citation": "ANEEL — Resolução Normativa nº 1.000/2021 (Suspensão do fornecimento)",
+      "title": "Aviso prévio antes do corte de energia",
+      "summaryPtBr": "A regra da ANEEL exige aviso prévio por escrito de 15 dias antes de suspender a energia por falta de pagamento, e não permite o corte por inadimplência em sextas-feiras, sábados, domingos, feriados e vésperas de feriado.",
+      "officialUrl": "https://www2.aneel.gov.br/cedoc/ren20211000.html",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["utility_shutoff_warning"],
+      "appliesToDocTypes": ["utility_shutoff_notice", "electricity_or_water_bill"]
+    },
+    {
+      "id": "aneel_ren_1000_solar",
+      "category": "official_guidance",
+      "citation": "ANEEL — REN nº 1.000/2021 (Micro e Minigeração Distribuída)",
+      "title": "Energia solar em casa é permitida, mas precisa de aprovação da distribuidora",
+      "summaryPtBr": "Ter energia solar em casa é permitido no Brasil. Porém, ligar o sistema na rede elétrica exige pedido e aprovação formal da distribuidora. Quando há divergência na medição, existe um caminho próprio para apresentar defesa.",
+      "officialUrl": "https://www2.aneel.gov.br/cedoc/ren20211000.html",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["solar_grid_connection_dispute"],
+      "appliesToDocTypes": ["utility_shutoff_notice", "electricity_or_water_bill"]
+    },
+    {
+      "id": "aneel_ren_1000_toi",
+      "category": "official_guidance",
+      "citation": "ANEEL — REN nº 1.000/2021 (Irregularidade na medição / TOI)",
+      "title": "Direitos em caso de acusação de irregularidade no medidor",
+      "summaryPtBr": "Quando a distribuidora aponta irregularidade na medição, o consumidor tem direito de acompanhar a perícia, receber cópia do Termo de Ocorrência e Inspeção (TOI) e apresentar defesa administrativa antes de aceitar a cobrança.",
+      "officialUrl": "https://www2.aneel.gov.br/cedoc/ren20211000.html",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["power_diversion_accusation"],
+      "appliesToDocTypes": ["utility_shutoff_notice", "electricity_or_water_bill"]
+    },
+    {
+      "id": "aneel_ouvidoria_guide",
+      "category": "official_guidance",
+      "citation": "Ouvidoria ANEEL — Telefone 167",
+      "title": "Reclamação contra a distribuidora de energia",
+      "summaryPtBr": "Primeiro registre a reclamação na distribuidora e anote o protocolo. Se o problema não for resolvido, você pode reclamar gratuitamente na ANEEL pelo telefone 167 ou pelo site.",
+      "officialUrl": "https://www.gov.br/aneel",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["utility_shutoff_warning", "power_diversion_accusation", "solar_grid_connection_dispute"],
+      "appliesToDocTypes": ["utility_shutoff_notice", "electricity_or_water_bill"]
+    },
+    {
+      "id": "bcb_cartao_rotativo",
+      "category": "official_guidance",
+      "citation": "Banco Central — Resolução CMN nº 4.549/2017 (Crédito rotativo do cartão)",
+      "title": "O rotativo do cartão tem prazo para acabar",
+      "summaryPtBr": "A dívida só pode ficar no rotativo do cartão até o vencimento da fatura seguinte. Depois disso, o banco ou a financeira deve oferecer um parcelamento, em condições mais vantajosas que as do rotativo.",
+      "officialUrl": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4549",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["high_credit_interest"],
+      "appliesToDocTypes": ["credit_card_or_loan"]
+    },
+    {
+      "id": "consumidor_gov_guide",
+      "category": "official_guidance",
+      "citation": "Consumidor.gov.br — Secretaria Nacional do Consumidor (Senacon)",
+      "title": "Reclamação online direto com a empresa",
+      "summaryPtBr": "Plataforma pública e gratuita em que o consumidor registra a reclamação e a empresa tem até 10 dias para responder. Bom primeiro passo para cobranças indevidas e problemas com cartões e serviços.",
+      "officialUrl": "https://www.consumidor.gov.br",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": ["hidden_annual_or_admin_fee", "high_credit_interest", "unclear_or_one_sided_terms"],
+      "appliesToDocTypes": ["credit_card_or_loan", "electricity_or_water_bill"]
+    },
+    {
+      "id": "defensoria_sp_guide",
+      "category": "official_guidance",
+      "citation": "Defensoria Pública do Estado de São Paulo",
+      "title": "Atendimento jurídico gratuito",
+      "summaryPtBr": "A Defensoria Pública de SP oferece atendimento jurídico gratuito para pessoas dentro dos critérios de renda, em disputas de contratos, moradia e consumo. Telefone: 0800 773 4340.",
+      "officialUrl": "https://www.defensoria.sp.def.br",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": [
+        "minimum_revenue_penalty_trap",
+        "unpaid_extra_chores_clause",
+        "long_exclusivity_lockin",
+        "power_diversion_accusation",
+        "illegal_double_rental_guarantee"
+      ],
+      "appliesToDocTypes": ["music_or_service_contract", "rental_contract", "utility_shutoff_notice", "other"]
+    },
+    {
+      "id": "procon_sp_guide",
+      "category": "official_guidance",
+      "citation": "Fundação Procon-SP",
+      "title": "Orientação e mediação gratuita para consumidores",
+      "summaryPtBr": "O Procon-SP orienta e faz mediação gratuita em problemas de consumo, como cartões de loja, cobranças e serviços essenciais (luz e água). Telefone: 151.",
+      "officialUrl": "https://www.procon.sp.gov.br",
+      "lastVerified": "2026-12-18",
+      "appliesToFlags": [
+        "high_credit_interest",
+        "hidden_annual_or_admin_fee",
+        "utility_shutoff_warning",
+        "solar_grid_connection_dispute",
+        "unclear_or_one_sided_terms"
+      ],
+      "appliesToDocTypes": ["credit_card_or_loan", "electricity_or_water_bill", "utility_shutoff_notice", "other"]
+    }
+  ]
+}

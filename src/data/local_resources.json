@@ -1,0 +1,93 @@
+{
+  "lastReviewed": "2026-12-18",
+  "officialChannels": {
+    "groupTitle": "Canais Oficiais (Gratuitos)",
+    "groupNote": "Órgãos públicos que orientam e ajudam de graça em problemas de contrato, consumo, moradia e serviços essenciais.",
+    "items": [
+      {
+        "id": "defensoria_sp",
+        "name": "Defensoria Pública do Estado de São Paulo",
+        "descriptionPtBr": "Atendimento jurídico gratuito para quem está dentro dos critérios de renda. Ajuda em contratos, moradia, aluguel e problemas de consumo.",
+        "phone": "0800 773 4340",
+        "url": "https://www.defensoria.sp.def.br",
+        "tags": ["jurídico", "gratuito", "moradia", "contratos"]
+      },
+      {
+        "id": "procon_sp",
+        "name": "Procon-SP",
+        "descriptionPtBr": "Orientação e mediação gratuita em relações de consumo: cartões de loja, cobranças indevidas, luz, água e telefone.",
+        "phone": "151",
+        "url": "https://www.procon.sp.gov.br",
+        "tags": ["consumo", "cartões", "cobranças"]
+      },
+      {
+        "id": "consumidor_gov",
+        "name": "Consumidor.gov.br",
+        "descriptionPtBr": "Plataforma pública e gratuita para registrar reclamação direto com a empresa, com acompanhamento da Secretaria Nacional do Consumidor.",
+        "url": "https://www.consumidor.gov.br",
+        "tags": ["reclamação", "online", "consumo"]
+      },
+      {
+        "id": "ouvidoria_aneel",
+        "name": "Ouvidoria ANEEL",
+        "descriptionPtBr": "Para reclamações sobre a distribuidora de energia (corte, cobrança, medição, energia solar), depois de tentar resolver com a própria distribuidora.",
+        "phone": "167",
+        "url": "https://www.gov.br/aneel",
+        "tags": ["energia", "corte", "solar"]
+      },
+      {
+        "id": "banco_central",
+        "name": "Banco Central — Reclamação contra bancos e financeiras",
+        "descriptionPtBr": "Para problemas com cartões, empréstimos e tarifas de bancos e financeiras, depois de tentar resolver com a instituição e com a ouvidoria dela.",
+        "phone": "145",
+        "url": "https://www.bcb.gov.br",
+        "tags": ["cartão", "banco", "financeira", "juros"]
+      },
+      {
+        "id": "juizado_especial_civel",
+        "name": "Juizado Especial Cível (TJSP)",
+        "descriptionPtBr": "Causas de até 20 salários mínimos podem ser apresentadas sem advogado (Lei 9.099/1995, Art. 9º). Acima disso e até 40 salários mínimos, é preciso advogado — a Defensoria pode ajudar.",
+        "url": "https://www.tjsp.jus.br",
+        "tags": ["justiça", "gratuito", "sem advogado"]
+      },
+      {
+        "id": "cras_perus",
+        "name": "CRAS Perus",
+        "descriptionPtBr": "Centro de Referência de Assistência Social: apoio para famílias, cadastro em programas sociais (CadÚnico) e encaminhamentos. Endereço e horário pela Central SP156.",
+        "phone": "156",
+        "url": "https://sp156.prefeitura.sp.gov.br",
+        "addressHint": "Distrito de Perus — consulte o endereço atualizado na Central SP156",
+        "tags": ["assistência social", "CadÚnico", "Perus"]
+      },
+      {
+        "id": "subprefeitura_perus",
+        "name": "Subprefeitura Perus-Anhanguera",
+        "descriptionPtBr": "Atendimento da Prefeitura de São Paulo na região (zeladoria, iluminação pública, serviços municipais). Solicitações pela Central SP156.",
+        "phone": "156",
+        "url": "https://www.prefeitura.sp.gov.br",
+        "addressHint": "Região de Perus e Anhanguera — Zona Noroeste de São Paulo",
+        "tags": ["prefeitura", "Perus", "serviços"]
+      }
+    ]
+  },
+  "communityChannels": {
+    "groupTitle": "Canais Comunitários Locais (Informação de Bairro — Não Oficiais)",
+    "groupNote": "Páginas comunitárias do bairro para informações locais — não são órgãos jurídicos. Rede comunitária independente, não órgão jurídico.",
+    "items": [
+      {
+        "id": "amigos_de_perus_facebook",
+        "name": "Amigos de Perus (Facebook)",
+        "descriptionPtBr": "Grupo comunitário local para avisos do bairro, quedas de energia e mobilização em Perus. Rede comunitária independente, não órgão jurídico.",
+        "url": "https://www.facebook.com/groups/1792295931431997",
+        "tags": ["comunidade", "avisos", "Perus"]
+      },
+      {
+        "id": "amigos_de_perus_instagram",
+        "name": "Amigos de Perus (Instagram)",
+        "descriptionPtBr": "Perfil comunitário local com avisos do bairro e informações sobre falta de energia e água em Perus. Rede comunitária independente, não órgão jurídico.",
+        "url": "https://www.instagram.com/explore/search/keyword/?q=amigos%20de%20perus",
+        "tags": ["comunidade", "avisos", "Perus"]
+      }
+    ]
+  }
+}
